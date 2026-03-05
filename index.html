@@ -1,0 +1,463 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DocTist - Website</title>
+    
+    <!-- Stylesheets -->
+    <link rel="stylesheet" href="style.css">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400..700&family=Oswald:wght@200..700&family=Redacted+Script:wght@300;400;700&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+
+<body>
+
+    <!-- Progress Bar -->
+    <div id="progress"></div>
+
+    <!-- Main Navigation -->
+    <nav class="navbar">
+        <div  class="nav-brand">
+            <a href="#home" class="logo">
+                <i class="fa-sharp fa-solid fa-tooth"></i>
+                <span class="brand-name">DocTist</span>
+            </a>
+        </div>
+
+        <ul class="nav-links" id="navLinks">
+            <li><a href="#home" class="active">Homepage</a></li>
+            <li><a href="#about">About Us</a></li>
+            <li><a href="#doctors">Medical Team</a></li>
+            <li><a href="#services">Services</a></li>
+            <li class="mobile-only">
+            <a href="#book" class="book-call-btn-mobile">Book a call</a>
+
+            </li>
+
+        </ul>
+
+        <div class="book-call desktop-only">
+            <a href="#book" class="book-call-btn">Book a call</a>
+        </div>
+
+        <div class="hamburger" id="hamburger">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+    </nav>
+
+    <!-- Hero Header -->
+    <header id="home" class="hero">
+        <div class="hero-content">
+            <img class="image" src="Dental syringe_upscayl_4x_remacri.png" alt="Dental Syringe">
+
+            <h1>
+                <span class="span4">Your </span><span class="span1">Health</span><span class="span2">,</span><br>
+                <span class="span5">Our</span> <span class="span3">Priority</span>
+            </h1>
+
+            <p>Experience world-class healthcare with our dedicated team of medical professionals.</p>
+            <div class="hero-cta">
+                <a href="#services" class="btn-primary">Explore Services</a>
+                <a href="#doctors" class="btn-secondary">Meet Our Team</a>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- About Section -->
+        <section id="about" class="about">
+            
+            <div class="about-container">
+                <!-- Left Column: Text -->
+                <div class="about-us">
+                    <h2 class="about-heading">About DocTist</h2>
+
+                    <p class="about-text">
+                        <span class="span-text3">Welcome to DocTist</span> <br>
+                        Modern dentistry with gentle, patient-centered care. Since 2010, we've helped families achieve healthy smiles through pain-free visits. <br>
+                        Our experienced team uses the latest technology to deliver precise, affordable treatments for all ages.<br>
+                         <span class="span-text1">Our Mission:</span> 
+                        <span class="span-text2">Exceptional dental care in a warm environment that puts patients first.</span>
+                    </p>
+                    
+                    </div>
+                </div>
+
+                <!-- Right Column: Image & List -->
+                <div class="about-us2">
+                    <div class="about-content">
+                        <h3 class="about-text2">Why Choose Us?</h3>
+                        <div class="text-icon1">
+                            <div class="feature-item"><i class="fa-solid fa-briefcase"></i> <h3 class="myh3">15+ Years of Experience</h3></div>
+                            <div class="feature-item"><i class="fa-solid fa-heart"></i><h3 class="myh3"> Gentle & Caring Team</h3></div>
+                            <div class="feature-item"><i class="fa-solid fa-clock"></i> <h3 class="myh3">Flexible Appointment Hours</h3></div>
+                            <div class="feature-item"><i class="fa-solid fa-credit-card"></i><h3 class="myh3"> Affordable Payment Plans </h3></div>
+                            <div class="feature-item"><i class="fa-solid fa-child"></i><h3 class="myh3"> All Ages Welcome </h3></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+         <!-- Team Section Placeholder -->
+        <section id="doctors">
+            <h1 class="doctor-title">Medical Team</h1>
+            <!-- Content Placeholder -->
+             <div class="card">
+                <div class="card-photo">
+                     <img class="doctor-img" src="Confident Medical Professional Photo on Lummi.jpg">
+             <div class="badge">Lead Dentist</div>
+            </div>
+                 <div class="card-body">
+                 <div class="card-name">Dr. Sarah Al-Mansouri</div>
+                     <div class="card-role">General & Cosmetic Dentistry</div>
+                         <p class="card-bio">15 years transforming smiles with gentle, patient-first care. Specialist in full-mouth restoration and aesthetic procedures.</p>
+                 <div class="card-stats">
+            <div class="stat">
+            <div class="stat-num">15+</div>
+
+            <div class="stat-label">Years</div>
+          </div>
+
+          <div class="stat">
+            <div class="stat-num">3k+</div>
+            <div class="stat-label">Patients</div>
+          </div>
+        </div>
+      </div>
+    </div>
+     <!--doctor2-->
+
+     <div class="card">
+                <div class="card-photo">
+                     <img class="doctor-img" src="Confident Medical Professional Photo on Lummi.jpg">
+             <div class="badge">Orthodontics</div>
+            </div>
+                 <div class="card-body">
+                 <div class="card-name">Dr. Youssef Benali</div>
+                     <div class="card-role">Orthodontist</div>
+                         <p class="card-bio">Expert in Invisalign and traditional braces. Helping teens and adults achieve perfectly aligned smiles.</p>
+                 <div class="card-stats">
+            <div class="stat">
+            <div class="stat-num">10+</div>
+            <div class="stat-label">Years</div>
+          </div>
+          <div class="stat">
+            <div class="stat-num">1.2k</div>
+            <div class="stat-label">Cases</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!--doctor 3 -->
+    <div class="card">
+                <div class="card-photo">
+                     <img class="doctor-img" src="Confident Medical Professional Photo on Lummi.jpg">
+             <div class="badge">Pediatric</div>
+            </div>
+                 <div class="card-body">
+                 <div class="card-name">Dr. Layla Hassan</div>
+                     <div class="card-role">Pediatric Dentist</div>
+                         <p class="card-bio">Making dental visits fun and fear-free for children of all ages. Specialized in early intervention and prevention.</p>
+                 <div class="card-stats">
+            <div class="stat">
+            <div class="stat-num">8+</div>
+            <div class="stat-label">Years</div>
+          </div>
+          <div class="stat">
+            <div class="stat-num">2k+</div>
+            <div class="stat-label">Kids</div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <!--doctor4-->
+    <div class="card">
+                <div class="card-photo">
+                     <img class="doctor-img" src="Confident Medical Professional Photo on Lummi.jpg">
+             <div class="badge">Implants</div>
+            </div>
+                 <div class="card-body">
+                 <div class="card-name">Dr. Karim Tazi</div>
+                     <div class="card-role">Implantologist</div>
+                         <p class="card-bio">Precision implant surgery and bone grafting. Restoring full function and natural aesthetics for patients.</p>
+                 <div class="card-stats">
+            <div class="stat">
+            <div class="stat-num">12+</div>
+            <div class="stat-label">Years</div>
+          </div>
+          <div class="stat">
+            <div class="stat-num">800+</div>
+            <div class="stat-label">Implants</div>
+          </div>
+        </div>
+      </div>
+    </div>
+        </section>
+
+      
+        <!-- Services Section -->
+        <section id="services">
+            <h2 class="about-h1">Our Services</h2>
+
+            <div class="services-item">
+                <article class="service-item1">
+                    <img src="Download AI generated Dental Hygiene Products on White Background for free.jfif" alt="General Dentistry">
+                    <h3 class="about-h2">General Dentistry</h3>
+                    <p class="about-p">Routine checkups, cleanings, fillings, and preventive care to keep your teeth healthy every day.</p>
+                </article>
+
+                <article class="service-item2">
+                    <img src="Fotos de Dental - Baixe fotos grátis de alta qualidade _ Freepik.jfif" alt="Cosmetic Dentistry">
+                    <h3 class="about-h2">Cosmetic Dentistry</h3>
+                    <p class="about-p">Teeth whitening, veneers, and smile makeovers to give you the confidence you deserve.</p>
+                </article>
+
+                <article class="service-item3">
+                    <img src="Ilustración de Stock Dentist mirror and a tooth model on dental clinic blur background, banner, copy space_ 3d illustration _ Adobe Stock.jfif" alt="Orthodontics">
+                    <h3 class="about-h2">Orthodontics</h3>
+                    <p class="about-p">Traditional braces and clear aligners (Invisalign) for children, teens, and adults.</p>
+                </article>
+
+                <article class="service-item4">
+                    <img src="Fotos de Dental - Baixe fotos grátis de alta qualidade _ Freepik.jfif" alt="Oral Surgery">
+                    <h3 class="about-h2">Oral Surgery</h3>
+                    <p class="about-p">Safe and precise tooth extractions, wisdom tooth removal, and dental implants.</p>
+                </article>
+
+                <article class="service-item5">
+                    <img src="download (6).jfif" alt="Pediatric Dentistry">
+                    <h3 class="about-h2">Pediatric Dentistry</h3>
+                    <p class="about-p">Gentle and fun dental care specially designed for children and toddlers.</p>
+                </article>
+            </div>
+        </section>
+
+<section id="frequently-q"
+         <div class="f&q">
+    <h1>Frequently Asked<br><em>Questions</em></h1>
+    <p class="hero-sub">Everything you need to know before your visit. Can't find an answer? Call us anytime.</p>
+  </div>
+
+ 
+
+  <div class="faq-wrapper">
+
+    <div class="faq-item">
+      <div class="faq-question" onclick="toggle(this)">
+        <div class="q-left">
+          <span class="q-num">01</span>
+          <span class="q-text">How often should I visit the dentist?</span>
+        </div>
+        <div class="q-icon">+</div>
+      </div>
+      <div class="faq-answer">
+        <p>We recommend visiting every 6 months for a routine checkup and professional cleaning. However, patients with gum disease, a history of cavities, or other conditions may need to come every 3–4 months.</p>
+      </div>
+    </div>
+
+    <div class="faq-item">
+      <div class="faq-question" onclick="toggle(this)">
+        <div class="q-left">
+          <span class="q-num">02</span>
+          <span class="q-text">Is teeth whitening safe?</span>
+        </div>
+        <div class="q-icon">+</div>
+      </div>
+      <div class="faq-answer">
+        <p>Yes — professional whitening at our clinic is completely safe. We use clinically approved bleaching agents and protect your gums throughout the procedure. Over-the-counter products can cause sensitivity if used incorrectly.</p>
+      </div>
+    </div>
+
+    <div class="faq-item">
+      <div class="faq-question" onclick="toggle(this)">
+        <div class="q-left">
+          <span class="q-num">03</span>
+          <span class="q-text">At what age should children first see a dentist?</span>
+        </div>
+        <div class="q-icon">+</div>
+      </div>
+      <div class="faq-answer">
+        <p>We recommend bringing your child for their first visit by age 1, or within 6 months of their first tooth appearing. Early visits help children get comfortable and let us catch any issues early.</p>
+      </div>
+    </div>
+
+    <div class="faq-item">
+      <div class="faq-question" onclick="toggle(this)">
+        <div class="q-left">
+          <span class="q-num">04</span>
+          <span class="q-text">Does getting a filling hurt?</span>
+        </div>
+        <div class="q-icon">+</div>
+      </div>
+      <div class="faq-answer">
+        <p>Not at all. We apply local anesthesia before the procedure, so you won't feel pain. You may feel mild pressure or vibration during the process. Most patients are surprised by how comfortable it is.</p>
+      </div>
+    </div>
+
+    <div class="faq-item">
+      <div class="faq-question" onclick="toggle(this)">
+        <div class="q-left">
+          <span class="q-num">05</span>
+          <span class="q-text">How long do dental implants last?</span>
+        </div>
+        <div class="q-icon">+</div>
+      </div>
+      <div class="faq-answer">
+        <p>With proper care, dental implants can last a lifetime. The crown on top typically lasts 10–15 years before needing replacement due to normal wear. Good oral hygiene and regular checkups are key.</p>
+      </div>
+    </div>
+
+    <div class="faq-item">
+      <div class="faq-question" onclick="toggle(this)">
+        <div class="q-left">
+          <span class="q-num">06</span>
+          <span class="q-text">Do you accept insurance / CNSS?</span>
+        </div>
+        <div class="q-icon">+</div>
+      </div>
+      <div class="faq-answer">
+        <p>Yes, we work with most major insurance providers and accept CNSS coverage. Our front desk team will verify your benefits before treatment so there are no surprises. We also offer flexible payment plans.</p>
+      </div>
+    </div>
+
+  </div>
+
+</section>
+
+       <section id="contact">
+            <div class="contact-bg-pattern"></div>
+            <div class="contact-container">
+                <div class="contact-header">
+                    <h2 class="contact-title">Contact me</h2>
+                    <div class="contact-line"></div>
+                </div>
+
+                <div class="contact-grid">
+                    <!-- Left Column: Info -->
+                    <div class="contact-info">
+                        <div class="info-block">
+                            <p class="info-label">Address</p>
+                            <p class="info-content">
+                                Manhattan, New York<br>
+                                <span>2023</span>
+                            </p>
+                        </div>
+
+                        <div class="info-block">
+                            <p class="info-label">Office Hours</p>
+                            <div class="hours-list">
+                                <div class="hours-row">
+                                    <span>Monday - Friday</span>
+                                    <span>09:00 - 18:00</span>
+                                </div>
+                                <div class="hours-row">
+                                    <span>Saturday</span>
+                                    <span>10:00 - 14:00</span>
+                                </div>
+                                <div class="hours-row">
+                                    <span>Sunday</span>
+                                    <span>Closed</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="info-block">
+                            <p class="info-label">Get in Touch</p>
+                            <div class="contact-links">
+                                <div class="contact-link-item">
+                                    <div class="link-icon">
+                                        <i class="fa-solid fa-envelope"></i>
+                                    </div>
+                                    <span class="link-text">contact@studio.com</span>
+                                </div>
+                                <div class="contact-link-item">
+                                    <div class="link-icon">
+                                        <i class="fa-solid fa-phone"></i>
+                                    </div>
+                                    <span class="link-text">(+48) 762 864 075</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Right Column: Form -->
+                    <div class="contact-form-wrapper">
+                        <form id="contactForm" class="contact-form">
+                            <div class="form-group">
+                                <input type="text" id="name" class="form-input" placeholder=" " required aria-label="Name">
+                                <label for="name" class="form-label">Name (required)</label>
+                                <div class="form-underline"></div>
+                            </div>
+
+                            <div class="form-group">
+                                <input type="email" id="email" class="form-input" placeholder=" " required aria-label="Email">
+                                <label for="email" class="form-label">Email (required)</label>
+                                <div class="form-underline"></div>
+                            </div>
+
+                            <div class="form-group">
+                                <input type="text" id="subject" class="form-input" placeholder=" " aria-label="Subject">
+                                <label for="subject" class="form-label">Subject</label>
+                                <div class="form-underline"></div>
+                            </div>
+
+                            <div class="form-group">
+                                <textarea id="message" class="form-input" placeholder=" " required aria-label="Message"></textarea>
+                                <label for="message" class="form-label">Message (required)</label>
+                                <div class="form-underline"></div>
+                            </div>
+
+                            <button type="submit" class="btn-submit">
+                                <span>Send Message</span>
+                            </button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-brand">
+                <i class="fa-sharp fa-solid fa-tooth"></i>
+                <span>DocTist</span>
+            </div>
+
+            <div class="footer-social">
+                <a href="#" aria-label="Twitter"><i class="fa-brands fa-twitter"></i></a>
+                <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+                <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+            </div>
+
+            <div class="footer-links">
+                <a href="#about">About Us</a>
+                <a href="#doctors">Our Team</a>
+                <a href="#services">Services</a>
+                <a href="#contact">Contact</a>
+                <a href="#">Privacy Policy</a>
+            </div>
+
+            <p class="footer-copyright">© 2023 DocTist. All rights reserved.</p>
+        </div>
+    </footer>
+
+   
+
+    <script src="script.js"></script>
+
+</body>
+</html>
